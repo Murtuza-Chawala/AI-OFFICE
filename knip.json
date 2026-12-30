@@ -60,8 +60,6 @@
     "typedoc"
   ],
   "ignoreDependencies": [
-    "@opencode/plugin",
-    "globals",
-    "zod"
+    "globals"
   ]
 }
