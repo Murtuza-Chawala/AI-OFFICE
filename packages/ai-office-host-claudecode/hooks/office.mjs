@@ -3,7 +3,7 @@
 // Dependency-free. Active only after the user runs /ai-office:run.
 import { spawnSync } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, renameSync, rmdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { closeSync, constants, existsSync, fstatSync, ftruncateSync, lstatSync, mkdirSync, openSync, readFileSync, renameSync, rmdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
@@ -141,6 +141,40 @@ function writeGateReceipt(id, state, gate) {
   }
 }
 
+// A missing receipt could let the reader borrow an older session's pass. Leave
+// invalid evidence at the exact receipt path when an atomic write fails, if safe.
+function invalidateGateReceipt(id, state) {
+  const dir = evidenceDir(id, state);
+  const artifacts = path.dirname(dir);
+  if (![path.dirname(artifacts), artifacts, dir].every((entry) => lstatSync(entry).isDirectory())) return;
+  const file = path.join(dir, 'gate-receipt.json');
+  let before;
+  try {
+    before = lstatSync(file);
+  } catch (error) {
+    if (error.code === 'ENOENT') writeFileSync(file, '', { flag: 'wx', mode: 0o600 });
+    return;
+  }
+  if (!before.isFile() || before.nlink !== 1) return;
+  const fd = openSync(file, constants.O_WRONLY | (constants.O_NOFOLLOW ?? 0) | (constants.O_NONBLOCK ?? 0));
+  try {
+    const current = fstatSync(fd);
+    if (current.isFile() && current.nlink === 1 && current.dev === before.dev && current.ino === before.ino) ftruncateSync(fd, 0);
+  } finally {
+    closeSync(fd);
+  }
+}
+
+function writeGateReceiptBestEffort(id, state, gate) {
+  try {
+    writeGateReceipt(id, state, gate);
+  } catch {
+    // Receipt evidence is optional. It must never interrupt persisted limits or
+    // gate accounting, even if the failure cannot be invalidated on disk.
+    try { invalidateGateReceipt(id, state); } catch { /* read-only or unavailable */ }
+  }
+}
+
 function writeEvidence(id, state, gate) {
   const dir = evidenceDir(id, state);
   mkdirSync(dir, { recursive: true });
@@ -162,8 +196,8 @@ export function handle(input) {
     const cwd = input.cwd ?? process.cwd();
     withLock(id, () => {
       const state = { ...flags, cwd, active: true, running: [], pending: [], total: 0, failures: 0, stopped: [], receiptRunId: randomUUID(), receiptStartedAt: Date.now() };
-      writeGateReceipt(id, state);
       save(id, state);
+      writeGateReceiptBestEffort(id, state);
     });
     const limits = `max ${flags.maxAgents} parallel subagents${flags.maxTotal === null ? '' : `, ${flags.maxTotal} in total`}`;
     return { stdout: `AI-OFFICE run active: ${limits}. Gate: ${flags.gate || testCommand(cwd) || 'none found'}. These limits are enforced by hooks.${versionWarning(claudeVersion())}` };
@@ -181,11 +215,11 @@ export function handle(input) {
       // A new /run can start while this gate is running. Never let stale completion
       // replace its pending evidence or active state, or publish a duplicate completion.
       if (!current?.active || current.receiptRunId !== state.receiptRunId) return null;
-      const file = writeEvidence(id, current, gate);
-      writeGateReceipt(id, current, gate);
       const failures = gate.passed ? current.failures : current.failures + 1;
       const giveUp = failures >= MAX_GATE_FAILURES;
       save(id, { ...current, failures, active: !gate.passed && !giveUp });
+      const file = writeEvidence(id, current, gate);
+      writeGateReceiptBestEffort(id, current, gate);
       return { file, failures, giveUp };
     });
     if (!result) return {};

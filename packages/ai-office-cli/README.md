@@ -50,6 +50,11 @@ its previous result; a late gate from an earlier run cannot overwrite the new re
 This is **gate evidence only**, not proof that the entire run, its cards or reviews passed.
 Older `gate.log` files are not treated as proof. No raw commands, prompts, identifiers, paths,
 file contents or test output are included. This first version is text-only and Claude Code-only.
+If an old session's receipt is corrupt, remove only its `.oficina/artifacts/cc-<session>/gate-receipt.json`
+file (or the obstructing empty directory at that exact path), not the other artifacts, then start a new run.
+Receipt writes are best-effort and never disable the limits or test gate. If a prior receipt
+cannot be replaced or invalidated (for example, a fully read-only artifacts directory), the CLI
+may still show that old recorded pass: restore write access and start a new run before sharing it.
 
 ### Where `install` writes
 

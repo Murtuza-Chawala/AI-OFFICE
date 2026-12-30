@@ -26411,7 +26411,7 @@ var callArgs = external_exports.object({
 // hooks/office.mjs
 import { spawnSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
-import { existsSync as existsSync3, mkdirSync, readFileSync as readFileSync2, renameSync, rmdirSync, rmSync, statSync as statSync2, writeFileSync } from "node:fs";
+import { closeSync, constants, existsSync as existsSync3, fstatSync, ftruncateSync, lstatSync, mkdirSync, openSync, readFileSync as readFileSync2, renameSync, rmdirSync, rmSync, statSync as statSync2, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path19 from "node:path";
 var RUN_COMMAND = /^\s*\/ai-office:run(\s|$)/;
@@ -26530,6 +26530,37 @@ function writeGateReceipt(id, state, gate) {
     rmSync(tmp, { force: true });
   }
 }
+function invalidateGateReceipt(id, state) {
+  const dir2 = evidenceDir(id, state);
+  const artifacts = path19.dirname(dir2);
+  if (![path19.dirname(artifacts), artifacts, dir2].every((entry) => lstatSync(entry).isDirectory())) return;
+  const file2 = path19.join(dir2, "gate-receipt.json");
+  let before;
+  try {
+    before = lstatSync(file2);
+  } catch (error62) {
+    if (error62.code === "ENOENT") writeFileSync(file2, "", { flag: "wx", mode: 384 });
+    return;
+  }
+  if (!before.isFile() || before.nlink !== 1) return;
+  const fd = openSync(file2, constants.O_WRONLY | (constants.O_NOFOLLOW ?? 0) | (constants.O_NONBLOCK ?? 0));
+  try {
+    const current = fstatSync(fd);
+    if (current.isFile() && current.nlink === 1 && current.dev === before.dev && current.ino === before.ino) ftruncateSync(fd, 0);
+  } finally {
+    closeSync(fd);
+  }
+}
+function writeGateReceiptBestEffort(id, state, gate) {
+  try {
+    writeGateReceipt(id, state, gate);
+  } catch {
+    try {
+      invalidateGateReceipt(id, state);
+    } catch {
+    }
+  }
+}
 function writeEvidence(id, state, gate) {
   const dir2 = evidenceDir(id, state);
   mkdirSync(dir2, { recursive: true });
@@ -26554,8 +26585,8 @@ function handle(input2) {
     const cwd = input2.cwd ?? process.cwd();
     withLock2(id, () => {
       const state = { ...flags, cwd, active: true, running: [], pending: [], total: 0, failures: 0, stopped: [], receiptRunId: randomUUID(), receiptStartedAt: Date.now() };
-      writeGateReceipt(id, state);
       save(id, state);
+      writeGateReceiptBestEffort(id, state);
     });
     const limits = `max ${flags.maxAgents} parallel subagents${flags.maxTotal === null ? "" : `, ${flags.maxTotal} in total`}`;
     return { stdout: `AI-OFFICE run active: ${limits}. Gate: ${flags.gate || testCommand(cwd) || "none found"}. These limits are enforced by hooks.${versionWarning(claudeVersion())}` };
@@ -26568,11 +26599,11 @@ function handle(input2) {
     const result = withLock2(id, () => {
       const current = load(id);
       if (!current?.active || current.receiptRunId !== state.receiptRunId) return null;
-      const file3 = writeEvidence(id, current, gate);
-      writeGateReceipt(id, current, gate);
       const failures2 = gate.passed ? current.failures : current.failures + 1;
       const giveUp2 = failures2 >= MAX_GATE_FAILURES;
       save(id, { ...current, failures: failures2, active: !gate.passed && !giveUp2 });
+      const file3 = writeEvidence(id, current, gate);
+      writeGateReceiptBestEffort(id, current, gate);
       return { file: file3, failures: failures2, giveUp: giveUp2 };
     });
     if (!result) return {};

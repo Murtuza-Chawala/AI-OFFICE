@@ -55,6 +55,13 @@ function receipt() {
 const artifacts = (id: string) => path.join(dir, '.oficina', 'artifacts', `cc-${id}`)
 const receiptPath = (id: string) => path.join(artifacts(id), 'gate-receipt.json')
 
+async function failReceiptRename() {
+  // A deterministic file-specific rename failure on an otherwise writable filesystem.
+  const inject = path.join(dir, 'fail-rename.cjs')
+  await fs.writeFile(inject, `const fs = require('node:fs'); const rename = fs.renameSync; fs.renameSync = (from, to) => { if (String(to).endsWith('gate-receipt.json')) throw Object.assign(new Error('synthetic rename failure'), {code: 'EBUSY'}); return rename(from, to) }; require('node:module').syncBuiltinESMExports();`)
+  env.NODE_OPTIONS = `${env.NODE_OPTIONS ?? ''} --require "${inject}"`.trim()
+}
+
 async function actualGate(exitCode: number) {
   await setupTest(exitCode)
   start()
@@ -137,6 +144,74 @@ describe('read-only Claude Code gate receipt', () => {
     expect(result.status).toBe(1)
     expect(result.stdout).toContain('NOT VERIFIED')
     expect(result.stdout).toContain('Gate exit: not recorded')
+  }, 20_000)
+
+  it('keeps limits and failed gate accounting active when the receipt path is obstructed', async () => {
+    await setupTest(7)
+    await fs.mkdir(receiptPath('s1'), { recursive: true })
+    const init = hook('UserPromptSubmit', 's1', {
+      prompt: '/ai-office:run --max-agents 1 --gate "npm test" synthetic',
+    })
+    expect(init.status).toBe(0)
+    expect(init.stdout).toContain('AI-OFFICE run active')
+    expect(hook('PreToolUse', 's1', { tool_name: 'Agent', tool_use_id: 'first' }).status).toBe(0)
+    const second = hook('PreToolUse', 's1', { tool_name: 'Agent', tool_use_id: 'second' })
+    expect(second.stdout).toContain('AI-OFFICE strict limit')
+    expect(receipt().status).toBe(1)
+    for (let failures = 1; failures <= 3; failures++) {
+      const result = hook('Stop', 's1')
+      expect(result.status).toBe(failures < 3 ? 2 : 0)
+      const state = JSON.parse(await fs.readFile(path.join(dir, 'plugin-data', 's1.json'), 'utf8'))
+      expect(state.failures).toBe(failures)
+      expect(state.active).toBe(failures < 3)
+    }
+    expect(receipt().status).toBe(1)
+    expect((await fs.stat(receiptPath('s1'))).isDirectory()).toBe(true)
+  }, 25_000)
+
+  it('persists state even if the legacy gate log directory cannot be created', async () => {
+    await setupTest(7)
+    const office = path.join(dir, '.oficina')
+    await fs.mkdir(office)
+    await fs.writeFile(path.join(office, 'artifacts'), canary)
+    start()
+    expect(hook('Stop', 's1').status).toBe(2)
+    const state = JSON.parse(await fs.readFile(path.join(dir, 'plugin-data', 's1.json'), 'utf8'))
+    expect(state.failures).toBe(1)
+    expect(state.active).toBe(true)
+    expect(receipt().status).toBe(1)
+  }, 20_000)
+
+  it('invalidates an old pass after an atomic receipt rename fails, without borrowing another pass', async () => {
+    await actualGate(0)
+    start('older')
+    expect(hook('Stop', 'older').status).toBe(0)
+    // The actual hook still runs with a real stale receipt and real on-disk state.
+    await failReceiptRename()
+    start()
+    const result = receipt()
+    expect(result.status).toBe(1)
+    expect(result.stdout).toContain('NOT VERIFIED')
+  }, 25_000)
+
+  it('leaves invalid evidence for a newly started session when rename fails', async () => {
+    await actualGate(0)
+    await failReceiptRename()
+    start('newer')
+    expect(await fs.readFile(receiptPath('newer'), 'utf8')).toBe('')
+    expect(receipt().status).toBe(1)
+  }, 20_000)
+
+  it('does not mutate a linked file when receipt invalidation fails', async () => {
+    const target = path.join(dir, 'private-data')
+    await fs.writeFile(target, canary)
+    await fs.mkdir(artifacts('s1'), { recursive: true })
+    await fs.link(target, receiptPath('s1'))
+    await failReceiptRename()
+    start()
+    expect(await fs.readFile(target, 'utf8')).toBe(canary)
+    expect(await fs.readFile(receiptPath('s1'), 'utf8')).toBe(canary)
+    expect(receipt().status).toBe(1)
   }, 20_000)
 
   it('rejects tied run start times and contradictory status or exit evidence', async () => {
