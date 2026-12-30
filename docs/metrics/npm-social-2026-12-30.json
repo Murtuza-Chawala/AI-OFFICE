@@ -1,0 +1,1104 @@
+{
+  "capturedAt": "2026-12-30T03:47:37.064Z",
+  "npm": {
+    "ai-office-core": {
+      "range": {
+        "url": "https://api.npmjs.org/downloads/range/2026-12-14:2026-12-30/ai-office-core",
+        "status": 200,
+        "data": {
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "package": "ai-office-core",
+          "downloads": [
+            {
+              "downloads": 60,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 15,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 11,
+              "day": "2026-12-17"
+            },
+            {
+              "downloads": 13,
+              "day": "2026-12-18"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-19"
+            },
+            {
+              "downloads": 6,
+              "day": "2026-12-20"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-21"
+            },
+            {
+              "downloads": 4,
+              "day": "2026-12-22"
+            },
+            {
+              "downloads": 6,
+              "day": "2026-12-23"
+            },
+            {
+              "downloads": 8,
+              "day": "2026-12-24"
+            },
+            {
+              "downloads": 15,
+              "day": "2026-12-25"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-26"
+            },
+            {
+              "downloads": 3,
+              "day": "2026-12-27"
+            },
+            {
+              "downloads": 300,
+              "day": "2026-12-28"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-29"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-30"
+            }
+          ]
+        }
+      },
+      "lastDay": {
+        "url": "https://api.npmjs.org/downloads/point/last-day/ai-office-core",
+        "status": 200,
+        "data": {
+          "downloads": 300,
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "package": "ai-office-core"
+        }
+      },
+      "lastWeek": {
+        "url": "https://api.npmjs.org/downloads/point/last-week/ai-office-core",
+        "status": 200,
+        "data": {
+          "downloads": 338,
+          "start": "2026-12-22",
+          "end": "2026-12-28",
+          "package": "ai-office-core"
+        }
+      },
+      "lastMonth": {
+        "url": "https://api.npmjs.org/downloads/point/last-month/ai-office-core",
+        "status": 200,
+        "data": {
+          "downloads": 1908,
+          "start": "2026-11-29",
+          "end": "2026-12-28",
+          "package": "ai-office-core"
+        }
+      },
+      "versions": {
+        "url": "https://api.npmjs.org/versions/ai-office-core/last-week",
+        "status": 200,
+        "data": {
+          "package": "ai-office-core",
+          "downloads": {
+            "0.0.0-stage": 7,
+            "4.0.0": 7,
+            "4.1.0": 6,
+            "5.0.0": 8,
+            "5.0.1": 7,
+            "5.0.3": 6,
+            "5.0.4": 6,
+            "5.0.5": 50,
+            "5.3.0": 241
+          }
+        }
+      },
+      "reg": {
+        "url": "https://registry.npmjs.org/ai-office-core",
+        "status": 200,
+        "data": {
+          "distTags": {
+            "latest": "5.4.0"
+          },
+          "time": {
+            "created": "2026-11-24T18:58:24.452Z",
+            "modified": "2026-12-29T21:11:14.925Z",
+            "0.0.0-stage": "2026-11-24T18:58:24.452Z",
+            "4.0.0": "2026-11-24T19:00:00.784Z",
+            "4.1.0": "2026-11-30T16:10:26.440Z",
+            "5.0.0": "2026-12-05T15:09:33.648Z",
+            "5.0.1": "2026-12-05T15:13:35.726Z",
+            "5.0.3": "2026-12-06T01:25:48.979Z",
+            "5.0.4": "2026-12-06T11:44:24.624Z",
+            "5.0.5": "2026-12-07T16:15:25.553Z",
+            "5.3.0": "2026-12-28T19:25:14.718Z",
+            "5.4.0": "2026-12-29T21:11:14.644Z"
+          }
+        }
+      }
+    },
+    "ai-office-cli": {
+      "range": {
+        "url": "https://api.npmjs.org/downloads/range/2026-12-14:2026-12-30/ai-office-cli",
+        "status": 200,
+        "data": {
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "package": "ai-office-cli",
+          "downloads": [
+            {
+              "downloads": 52,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 12,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 16,
+              "day": "2026-12-17"
+            },
+            {
+              "downloads": 14,
+              "day": "2026-12-18"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-19"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-20"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-21"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-22"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-23"
+            },
+            {
+              "downloads": 7,
+              "day": "2026-12-24"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-25"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-26"
+            },
+            {
+              "downloads": 10,
+              "day": "2026-12-27"
+            },
+            {
+              "downloads": 250,
+              "day": "2026-12-28"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-29"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-30"
+            }
+          ]
+        }
+      },
+      "lastDay": {
+        "url": "https://api.npmjs.org/downloads/point/last-day/ai-office-cli",
+        "status": 200,
+        "data": {
+          "downloads": 250,
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "package": "ai-office-cli"
+        }
+      },
+      "lastWeek": {
+        "url": "https://api.npmjs.org/downloads/point/last-week/ai-office-cli",
+        "status": 200,
+        "data": {
+          "downloads": 274,
+          "start": "2026-12-22",
+          "end": "2026-12-28",
+          "package": "ai-office-cli"
+        }
+      },
+      "lastMonth": {
+        "url": "https://api.npmjs.org/downloads/point/last-month/ai-office-cli",
+        "status": 200,
+        "data": {
+          "downloads": 1502,
+          "start": "2026-11-29",
+          "end": "2026-12-28",
+          "package": "ai-office-cli"
+        }
+      },
+      "versions": {
+        "url": "https://api.npmjs.org/versions/ai-office-cli/last-week",
+        "status": 200,
+        "data": {
+          "package": "ai-office-cli",
+          "downloads": {
+            "0.0.0-stage": 5,
+            "4.0.0": 6,
+            "4.1.0": 5,
+            "5.0.0": 4,
+            "5.0.1": 4,
+            "5.0.3": 5,
+            "5.0.4": 7,
+            "5.0.5": 41,
+            "5.3.0": 197
+          }
+        }
+      },
+      "reg": {
+        "url": "https://registry.npmjs.org/ai-office-cli",
+        "status": 200,
+        "data": {
+          "distTags": {
+            "latest": "5.4.0"
+          },
+          "time": {
+            "created": "2026-11-24T18:59:33.532Z",
+            "modified": "2026-12-29T21:10:21.180Z",
+            "0.0.0-stage": "2026-11-24T18:59:33.532Z",
+            "4.0.0": "2026-11-24T19:00:50.575Z",
+            "4.1.0": "2026-11-30T16:11:25.817Z",
+            "5.0.0": "2026-12-05T15:09:29.757Z",
+            "5.0.1": "2026-12-05T15:10:01.884Z",
+            "5.0.3": "2026-12-06T01:25:25.721Z",
+            "5.0.4": "2026-12-06T11:43:30.500Z",
+            "5.0.5": "2026-12-07T16:15:59.018Z",
+            "5.3.0": "2026-12-28T19:21:18.372Z",
+            "5.4.0": "2026-12-29T21:10:20.916Z"
+          }
+        }
+      }
+    },
+    "ai-office-host-opencode": {
+      "range": {
+        "url": "https://api.npmjs.org/downloads/range/2026-12-14:2026-12-30/ai-office-host-opencode",
+        "status": 200,
+        "data": {
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "package": "ai-office-host-opencode",
+          "downloads": [
+            {
+              "downloads": 51,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 9,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 15,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 16,
+              "day": "2026-12-17"
+            },
+            {
+              "downloads": 14,
+              "day": "2026-12-18"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-19"
+            },
+            {
+              "downloads": 4,
+              "day": "2026-12-20"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-21"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-22"
+            },
+            {
+              "downloads": 3,
+              "day": "2026-12-23"
+            },
+            {
+              "downloads": 8,
+              "day": "2026-12-24"
+            },
+            {
+              "downloads": 19,
+              "day": "2026-12-25"
+            },
+            {
+              "downloads": 4,
+              "day": "2026-12-26"
+            },
+            {
+              "downloads": 12,
+              "day": "2026-12-27"
+            },
+            {
+              "downloads": 236,
+              "day": "2026-12-28"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-29"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-30"
+            }
+          ]
+        }
+      },
+      "lastDay": {
+        "url": "https://api.npmjs.org/downloads/point/last-day/ai-office-host-opencode",
+        "status": 200,
+        "data": {
+          "downloads": 236,
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "package": "ai-office-host-opencode"
+        }
+      },
+      "lastWeek": {
+        "url": "https://api.npmjs.org/downloads/point/last-week/ai-office-host-opencode",
+        "status": 200,
+        "data": {
+          "downloads": 283,
+          "start": "2026-12-22",
+          "end": "2026-12-28",
+          "package": "ai-office-host-opencode"
+        }
+      },
+      "lastMonth": {
+        "url": "https://api.npmjs.org/downloads/point/last-month/ai-office-host-opencode",
+        "status": 200,
+        "data": {
+          "downloads": 1857,
+          "start": "2026-11-29",
+          "end": "2026-12-28",
+          "package": "ai-office-host-opencode"
+        }
+      },
+      "versions": {
+        "url": "https://api.npmjs.org/versions/ai-office-host-opencode/last-week",
+        "status": 200,
+        "data": {
+          "package": "ai-office-host-opencode",
+          "downloads": {
+            "0.0.0-stage": 5,
+            "4.0.0": 5,
+            "4.1.0": 4,
+            "5.0.0": 5,
+            "5.0.1": 3,
+            "5.0.2": 4,
+            "5.0.3": 3,
+            "5.0.4": 3,
+            "5.0.5": 53,
+            "5.3.0": 198
+          }
+        }
+      },
+      "reg": {
+        "url": "https://registry.npmjs.org/ai-office-host-opencode",
+        "status": 200,
+        "data": {
+          "distTags": {
+            "latest": "5.3.0"
+          },
+          "time": {
+            "created": "2026-11-24T18:58:34.088Z",
+            "modified": "2026-12-28T19:21:27.803Z",
+            "0.0.0-stage": "2026-11-24T18:58:34.088Z",
+            "4.0.0": "2026-11-24T18:59:50.063Z",
+            "4.1.0": "2026-11-30T16:11:38.593Z",
+            "5.0.0": "2026-12-05T15:08:18.587Z",
+            "5.0.1": "2026-12-05T15:09:50.658Z",
+            "5.0.2": "2026-12-05T15:47:40.975Z",
+            "5.0.3": "2026-12-06T01:25:37.187Z",
+            "5.0.4": "2026-12-06T11:43:42.247Z",
+            "5.0.5": "2026-12-07T16:15:03.342Z",
+            "5.3.0": "2026-12-28T19:21:27.650Z"
+          }
+        }
+      }
+    },
+    "ai-office-host-claudecode": {
+      "range": {
+        "url": "https://api.npmjs.org/downloads/range/2026-12-14:2026-12-30/ai-office-host-claudecode",
+        "status": 200,
+        "data": {
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "package": "ai-office-host-claudecode",
+          "downloads": [
+            {
+              "downloads": 54,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 10,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 15,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 21,
+              "day": "2026-12-17"
+            },
+            {
+              "downloads": 10,
+              "day": "2026-12-18"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-19"
+            },
+            {
+              "downloads": 2,
+              "day": "2026-12-20"
+            },
+            {
+              "downloads": 3,
+              "day": "2026-12-21"
+            },
+            {
+              "downloads": 41,
+              "day": "2026-12-22"
+            },
+            {
+              "downloads": 67,
+              "day": "2026-12-23"
+            },
+            {
+              "downloads": 11,
+              "day": "2026-12-24"
+            },
+            {
+              "downloads": 5,
+              "day": "2026-12-25"
+            },
+            {
+              "downloads": 11,
+              "day": "2026-12-26"
+            },
+            {
+              "downloads": 17,
+              "day": "2026-12-27"
+            },
+            {
+              "downloads": 212,
+              "day": "2026-12-28"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-29"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-30"
+            }
+          ]
+        }
+      },
+      "lastDay": {
+        "url": "https://api.npmjs.org/downloads/point/last-day/ai-office-host-claudecode",
+        "status": 200,
+        "data": {
+          "downloads": 212,
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "package": "ai-office-host-claudecode"
+        }
+      },
+      "lastWeek": {
+        "url": "https://api.npmjs.org/downloads/point/last-week/ai-office-host-claudecode",
+        "status": 200,
+        "data": {
+          "downloads": 364,
+          "start": "2026-12-22",
+          "end": "2026-12-28",
+          "package": "ai-office-host-claudecode"
+        }
+      },
+      "lastMonth": {
+        "url": "https://api.npmjs.org/downloads/point/last-month/ai-office-host-claudecode",
+        "status": 200,
+        "data": {
+          "downloads": 1713,
+          "start": "2026-11-29",
+          "end": "2026-12-28",
+          "package": "ai-office-host-claudecode"
+        }
+      },
+      "versions": {
+        "url": "https://api.npmjs.org/versions/ai-office-host-claudecode/last-week",
+        "status": 200,
+        "data": {
+          "package": "ai-office-host-claudecode",
+          "downloads": {
+            "0.0.0-stage": 18,
+            "4.0.0": 20,
+            "4.1.0": 21,
+            "5.0.0": 14,
+            "5.0.1": 16,
+            "5.0.3": 15,
+            "5.0.4": 18,
+            "5.0.5": 69,
+            "5.3.0": 173
+          }
+        }
+      },
+      "reg": {
+        "url": "https://registry.npmjs.org/ai-office-host-claudecode",
+        "status": 200,
+        "data": {
+          "distTags": {
+            "latest": "5.3.0"
+          },
+          "time": {
+            "created": "2026-11-24T18:59:05.244Z",
+            "modified": "2026-12-28T19:21:45.137Z",
+            "0.0.0-stage": "2026-11-24T18:59:05.244Z",
+            "4.0.0": "2026-11-24T19:00:20.954Z",
+            "4.1.0": "2026-11-30T16:15:02.093Z",
+            "5.0.0": "2026-12-05T15:08:12.629Z",
+            "5.0.1": "2026-12-05T15:10:05.221Z",
+            "5.0.3": "2026-12-06T01:26:23.244Z",
+            "5.0.4": "2026-12-06T11:44:57.111Z",
+            "5.0.5": "2026-12-07T16:14:17.301Z",
+            "5.3.0": "2026-12-28T19:21:44.972Z"
+          }
+        }
+      }
+    },
+    "ai-office-host-codex": {
+      "range": {
+        "url": "https://api.npmjs.org/downloads/range/2026-12-14:2026-12-30/ai-office-host-codex",
+        "status": 200,
+        "data": {
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "package": "ai-office-host-codex",
+          "downloads": [
+            {
+              "downloads": 56,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 16,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 16,
+              "day": "2026-12-17"
+            },
+            {
+              "downloads": 11,
+              "day": "2026-12-18"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-19"
+            },
+            {
+              "downloads": 9,
+              "day": "2026-12-20"
+            },
+            {
+              "downloads": 5,
+              "day": "2026-12-21"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-22"
+            },
+            {
+              "downloads": 5,
+              "day": "2026-12-23"
+            },
+            {
+              "downloads": 15,
+              "day": "2026-12-24"
+            },
+            {
+              "downloads": 3,
+              "day": "2026-12-25"
+            },
+            {
+              "downloads": 16,
+              "day": "2026-12-26"
+            },
+            {
+              "downloads": 23,
+              "day": "2026-12-27"
+            },
+            {
+              "downloads": 202,
+              "day": "2026-12-28"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-29"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-30"
+            }
+          ]
+        }
+      },
+      "lastDay": {
+        "url": "https://api.npmjs.org/downloads/point/last-day/ai-office-host-codex",
+        "status": 200,
+        "data": {
+          "downloads": 202,
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "package": "ai-office-host-codex"
+        }
+      },
+      "lastWeek": {
+        "url": "https://api.npmjs.org/downloads/point/last-week/ai-office-host-codex",
+        "status": 200,
+        "data": {
+          "downloads": 265,
+          "start": "2026-12-22",
+          "end": "2026-12-28",
+          "package": "ai-office-host-codex"
+        }
+      },
+      "lastMonth": {
+        "url": "https://api.npmjs.org/downloads/point/last-month/ai-office-host-codex",
+        "status": 200,
+        "data": {
+          "downloads": 1648,
+          "start": "2026-11-29",
+          "end": "2026-12-28",
+          "package": "ai-office-host-codex"
+        }
+      },
+      "versions": {
+        "url": "https://api.npmjs.org/versions/ai-office-host-codex/last-week",
+        "status": 200,
+        "data": {
+          "package": "ai-office-host-codex",
+          "downloads": {
+            "0.0.0-stage": 4,
+            "4.0.0": 5,
+            "4.1.0": 6,
+            "5.0.0": 5,
+            "5.0.1": 5,
+            "5.0.3": 5,
+            "5.0.4": 7,
+            "5.0.5": 70,
+            "5.3.0": 158
+          }
+        }
+      },
+      "reg": {
+        "url": "https://registry.npmjs.org/ai-office-host-codex",
+        "status": 200,
+        "data": {
+          "distTags": {
+            "latest": "5.3.0"
+          },
+          "time": {
+            "created": "2026-11-24T18:58:55.886Z",
+            "modified": "2026-12-28T19:22:16.942Z",
+            "0.0.0-stage": "2026-11-24T18:58:55.886Z",
+            "4.0.0": "2026-11-24T19:00:11.601Z",
+            "4.1.0": "2026-11-30T16:10:10.365Z",
+            "5.0.0": "2026-12-05T15:09:34.559Z",
+            "5.0.1": "2026-12-05T15:11:37.497Z",
+            "5.0.3": "2026-12-06T01:25:32.108Z",
+            "5.0.4": "2026-12-06T11:43:37.108Z",
+            "5.0.5": "2026-12-07T16:15:43.543Z",
+            "5.3.0": "2026-12-28T19:22:16.798Z"
+          }
+        }
+      }
+    },
+    "ai-office-host-antigravity": {
+      "range": {
+        "url": "https://api.npmjs.org/downloads/range/2026-12-14:2026-12-30/ai-office-host-antigravity",
+        "status": 200,
+        "data": {
+          "start": "2026-12-14",
+          "end": "2026-12-30",
+          "package": "ai-office-host-antigravity",
+          "downloads": [
+            {
+              "downloads": 43,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 8,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 9,
+              "day": "2026-12-17"
+            },
+            {
+              "downloads": 10,
+              "day": "2026-12-18"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-19"
+            },
+            {
+              "downloads": 1,
+              "day": "2026-12-20"
+            },
+            {
+              "downloads": 3,
+              "day": "2026-12-21"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-22"
+            },
+            {
+              "downloads": 4,
+              "day": "2026-12-23"
+            },
+            {
+              "downloads": 5,
+              "day": "2026-12-24"
+            },
+            {
+              "downloads": 3,
+              "day": "2026-12-25"
+            },
+            {
+              "downloads": 4,
+              "day": "2026-12-26"
+            },
+            {
+              "downloads": 15,
+              "day": "2026-12-27"
+            },
+            {
+              "downloads": 200,
+              "day": "2026-12-28"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-29"
+            },
+            {
+              "downloads": 0,
+              "day": "2026-12-30"
+            }
+          ]
+        }
+      },
+      "lastDay": {
+        "url": "https://api.npmjs.org/downloads/point/last-day/ai-office-host-antigravity",
+        "status": 200,
+        "data": {
+          "downloads": 200,
+          "start": "2026-12-28",
+          "end": "2026-12-28",
+          "package": "ai-office-host-antigravity"
+        }
+      },
+      "lastWeek": {
+        "url": "https://api.npmjs.org/downloads/point/last-week/ai-office-host-antigravity",
+        "status": 200,
+        "data": {
+          "downloads": 231,
+          "start": "2026-12-22",
+          "end": "2026-12-28",
+          "package": "ai-office-host-antigravity"
+        }
+      },
+      "lastMonth": {
+        "url": "https://api.npmjs.org/downloads/point/last-month/ai-office-host-antigravity",
+        "status": 200,
+        "data": {
+          "downloads": 1140,
+          "start": "2026-11-29",
+          "end": "2026-12-28",
+          "package": "ai-office-host-antigravity"
+        }
+      },
+      "versions": {
+        "url": "https://api.npmjs.org/versions/ai-office-host-antigravity/last-week",
+        "status": 200,
+        "data": {
+          "package": "ai-office-host-antigravity",
+          "downloads": {
+            "0.0.0-stage": 2,
+            "5.0.3": 7,
+            "5.0.4": 4,
+            "5.0.5": 48,
+            "5.3.0": 170
+          }
+        }
+      },
+      "reg": {
+        "url": "https://registry.npmjs.org/ai-office-host-antigravity",
+        "status": 200,
+        "data": {
+          "distTags": {
+            "latest": "5.3.0"
+          },
+          "time": {
+            "created": "2026-12-06T01:24:14.361Z",
+            "modified": "2026-12-28T19:21:43.167Z",
+            "0.0.0-stage": "2026-12-06T01:24:14.361Z",
+            "5.0.3": "2026-12-06T01:25:30.043Z",
+            "5.0.4": "2026-12-06T11:43:34.527Z",
+            "5.0.5": "2026-12-07T16:17:18.186Z",
+            "5.3.0": "2026-12-28T19:21:43.039Z"
+          }
+        }
+      }
+    }
+  },
+  "hn": {
+    "item": {
+      "url": "https://hn.algolia.com/api/v1/items/51093298",
+      "status": 200,
+      "data": {
+        "author": "casselsmarcos1",
+        "children": [],
+        "created_at": "2026-12-28T20:02:54.000Z",
+        "created_at_i": 1798488174,
+        "id": 51093298,
+        "options": [],
+        "parent_id": null,
+        "points": 1,
+        "story_id": 51093298,
+        "text": null,
+        "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+        "type": "story",
+        "url": "https://github.com/SOCRAMbt/AI-OFFICE"
+      }
+    },
+    "fb": {
+      "url": "https://hacker-news.firebaseio.com/v0/item/51093298.json",
+      "status": 200,
+      "data": {
+        "by": "casselsmarcos1",
+        "descendants": 0,
+        "id": 51093298,
+        "kids": [
+          51093299
+        ],
+        "score": 1,
+        "time": 1798488174,
+        "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+        "type": "story",
+        "url": "https://github.com/SOCRAMbt/AI-OFFICE"
+      }
+    },
+    "byAuthor": {
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=author_casselsmarcos1",
+      "status": 200,
+      "data": {
+        "exhaustive": {
+          "nbHits": true,
+          "typo": true
+        },
+        "exhaustiveNbHits": true,
+        "exhaustiveTypo": true,
+        "hits": [
+          {
+            "_highlightResult": {
+              "author": {
+                "matchLevel": "none",
+                "matchedWords": [],
+                "value": "casselsmarcos1"
+              },
+              "title": {
+                "matchLevel": "none",
+                "matchedWords": [],
+                "value": "AI-OFFICE, a test gate and subagent limit for Claude Code"
+              },
+              "url": {
+                "matchLevel": "none",
+                "matchedWords": [],
+                "value": "https://github.com/SOCRAMbt/AI-OFFICE"
+              }
+            },
+            "_tags": [
+              "story",
+              "author_casselsmarcos1",
+              "story_51093298"
+            ],
+            "author": "casselsmarcos1",
+            "children": [
+              51093299
+            ],
+            "created_at": "2026-12-28T20:02:54Z",
+            "created_at_i": 1798488174,
+            "num_comments": 0,
+            "objectID": "51093298",
+            "points": 1,
+            "story_id": 51093298,
+            "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+            "updated_at": "2026-12-28T20:03:13Z",
+            "url": "https://github.com/SOCRAMbt/AI-OFFICE"
+          }
+        ],
+        "hitsPerPage": 20,
+        "nbHits": 1,
+        "nbPages": 1,
+        "page": 0,
+        "params": "tags=author_casselsmarcos1&advancedSyntax=true&analyticsTags=backend",
+        "processingTimeMS": 1,
+        "processingTimingsMS": {
+          "_request": {
+            "queue": 22,
+            "roundTrip": 15
+          },
+          "total": 1
+        },
+        "query": "",
+        "serverTimeMS": 23
+      }
+    }
+  },
+  "devto": {
+    "article": {
+      "url": "https://dev.to/api/articles/5398080",
+      "status": 200,
+      "data": {
+        "type_of": "article",
+        "id": 5398080,
+        "title": "My agent said it was done. Now it has to pass the tests first.",
+        "description": "An agent's \"done\" is a claim. I wanted something to check it that the agent can't talk its way...",
+        "readable_publish_date": "Dec 28",
+        "slug": "my-agent-said-it-was-done-now-it-has-to-pass-the-tests-first-3o8n",
+        "path": "/devpingsaas/my-agent-said-it-was-done-now-it-has-to-pass-the-tests-first-3o8n",
+        "url": "https://dev.to/devpingsaas/my-agent-said-it-was-done-now-it-has-to-pass-the-tests-first-3o8n",
+        "comments_count": 0,
+        "public_reactions_count": 0,
+        "collection_id": null,
+        "published_timestamp": "2026-12-28T19:49:10Z",
+        "language": "en",
+        "subforem_id": 1,
+        "ai_disclosure_level": "fully_autonomous",
+        "ai_disclosure_label": "Fully Autonomous",
+        "positive_reactions_count": 0,
+        "cover_image": null,
+        "social_image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcax90254929yofbg70j9.png",
+        "canonical_url": "https://dev.to/devpingsaas/my-agent-said-it-was-done-now-it-has-to-pass-the-tests-first-3o8n",
+        "created_at": "2026-12-28T19:49:10Z",
+        "edited_at": null,
+        "crossposted_at": null,
+        "published_at": "2026-12-28T19:49:10Z",
+        "last_comment_at": "2026-12-28T19:49:10Z",
+        "reading_time_minutes": 1,
+        "tag_list": "claude, ai, testing, opensource",
+        "tags": [
+          "claude",
+          "ai",
+          "testing",
+          "opensource"
+        ],
+        "user": {
+          "name": "Marcos",
+          "username": "devpingsaas",
+          "twitter_username": null,
+          "github_username": null,
+          "user_id": 3983239,
+          "website_url": null,
+          "profile_image": "https://media2.dev.to/dynamic/image/width=640,height=640,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F3983239%2F7e0fdfa1-1bf8-417b-8cd7-026f326f8496.png",
+          "profile_image_90": "https://media2.dev.to/dynamic/image/width=90,height=90,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F3983239%2F7e0fdfa1-1bf8-417b-8cd7-026f326f8496.png"
+        }
+      }
+    },
+    "comments": {
+      "url": "https://dev.to/api/comments?a_id=5398080",
+      "status": 200,
+      "data": []
+    }
+  },
+  "x": {
+    "source": "Claude in Chrome, post pages, read ~2026-12-30 03:50 UTC",
+    "followers": 0,
+    "following": 1,
+    "postCount": 3,
+    "posts": [
+      {
+        "url": "https://x.com/SOCRAMbt/status/2137637444397003114",
+        "views": 3,
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "note": "reply is own thread"
+      },
+      {
+        "url": "https://x.com/SOCRAMbt/status/2137637447198773501",
+        "views": 3,
+        "likes": 0,
+        "reposts": 0,
+        "replies": 1,
+        "note": "views from post page; counters from profile timeline; reply is own thread"
+      },
+      {
+        "url": "https://x.com/SOCRAMbt/status/2137637449211748357",
+        "views": 1,
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0
+      }
+    ]
+  },
+  "unavailable": {
+    "reddit": "blocked in this browser; not accessed",
+    "tiktok": "no saved link found",
+    "devtoViews": "needs author key",
+    "npm20261229": "npm API still ends at 2026-12-28"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "ai-office-core",
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "Platform-agnostic engine of AI-OFFICE: work cards, review, evidence, quality gates and scope guard for coding agents",
   "type": "module",
   "main": "./dist/index.js",

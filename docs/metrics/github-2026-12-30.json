@@ -1,0 +1,969 @@
+{
+  "takenAt": "2026-12-30T03:48:14.922Z",
+  "repo": {
+    "stars": 1,
+    "forks": 2,
+    "watchers": 0,
+    "openIssuesAndPrs": 9
+  },
+  "views": {
+    "count": 79,
+    "uniques": 70,
+    "views": [
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 0,
+        "uniques": 0
+      },
+      {
+        "timestamp": "2026-12-16T00:00:00Z",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "timestamp": "2026-12-17T00:00:00Z",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 5,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 7,
+        "uniques": 6
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-12-25T00:00:00Z",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-12-26T00:00:00Z",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-27T00:00:00Z",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "timestamp": "2026-12-28T00:00:00Z",
+        "count": 31,
+        "uniques": 27
+      }
+    ]
+  },
+  "clones": {
+    "count": 1084,
+    "uniques": 120,
+    "clones": [
+      {
+        "timestamp": "2026-12-15T00:00:00Z",
+        "count": 18,
+        "uniques": 11
+      },
+      {
+        "timestamp": "2026-12-16T00:00:00Z",
+        "count": 10,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-17T00:00:00Z",
+        "count": 42,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-12-18T00:00:00Z",
+        "count": 12,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-19T00:00:00Z",
+        "count": 18,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-12-20T00:00:00Z",
+        "count": 26,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-12-21T00:00:00Z",
+        "count": 174,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-22T00:00:00Z",
+        "count": 7,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-23T00:00:00Z",
+        "count": 14,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-12-24T00:00:00Z",
+        "count": 36,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-25T00:00:00Z",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-12-26T00:00:00Z",
+        "count": 10,
+        "uniques": 6
+      },
+      {
+        "timestamp": "2026-12-27T00:00:00Z",
+        "count": 8,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-12-28T00:00:00Z",
+        "count": 705,
+        "uniques": 55
+      }
+    ]
+  },
+  "referrers": [
+    {
+      "referrer": "Google",
+      "count": 39,
+      "uniques": 38
+    },
+    {
+      "referrer": "github.com",
+      "count": 7,
+      "uniques": 6
+    },
+    {
+      "referrer": "news.ycombinator.com",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "vuink.com",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/socrambt/ai-office",
+      "title": "Overview",
+      "count": 41,
+      "uniques": 40
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE",
+      "title": "Overview",
+      "count": 24,
+      "uniques": 22
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/activity",
+      "title": "/activity",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/blob/main/docs",
+      "title": "/blob/main/docs",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/blob/main/docs/assets/office.svg",
+      "title": "/blob/main/docs/assets/office.svg",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/issues",
+      "title": "/issues",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/issues/33",
+      "title": "/issues/33",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/issues/37",
+      "title": "/issues/37",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/issues/42",
+      "title": "/issues/42",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/SOCRAMbt/AI-OFFICE/issues/43",
+      "title": "/issues/43",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "stargazers": [
+    {
+      "login": "tkersey",
+      "starred_at": "2026-12-29T06:01:04Z"
+    }
+  ],
+  "forks": [
+    {
+      "login": "ihprokinguni2042-crypto",
+      "created_at": "2026-12-28T21:59:28Z"
+    },
+    {
+      "login": "P1LOTRX",
+      "created_at": "2026-11-18T16:05:03Z"
+    },
+    {
+      "login": "bochaah",
+      "created_at": "2026-11-13T21:28:34Z"
+    }
+  ],
+  "watchers": [],
+  "issuesAndPrs": [
+    {
+      "n": 45,
+      "user": "ihprokinguni2042-crypto",
+      "created_at": "2026-12-28T22:01:08Z",
+      "state": "open",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 44,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T20:25:30Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 1
+    },
+    {
+      "n": 43,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T20:25:28Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 42,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T20:25:26Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 41,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-28T19:09:06Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 40,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-28T19:08:58Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 39,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-28T19:08:41Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 2
+    },
+    {
+      "n": 37,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:07:05Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 36,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:07:03Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 35,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:07:01Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 34,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:06:59Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 33,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:06:57Z",
+      "state": "open",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 32,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:06:55Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 31,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T17:12:43Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 30,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-17T12:45:49Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 2
+    },
+    {
+      "n": 29,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-11T17:59:14Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 28,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-10T12:45:15Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 27,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-07T16:25:33Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 26,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-07T15:30:10Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 25,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T11:44:03Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 24,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T11:43:26Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 23,
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-06T04:41:52Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 22,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T01:32:33Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 21,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T01:30:22Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 20,
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-03T12:47:26Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 19,
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-26T12:46:54Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 18,
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-18T18:38:10Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 13,
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T14:27:11Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 1
+    },
+    {
+      "n": 12,
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T14:27:10Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 11,
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T14:27:09Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 10,
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T14:27:08Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 1
+    },
+    {
+      "n": 9,
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T14:27:07Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 0
+    },
+    {
+      "n": 8,
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-11T21:08:16Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 7,
+      "user": "dependabot[bot]",
+      "created_at": "2026-10-29T02:25:40Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 6,
+      "user": "dependabot[bot]",
+      "created_at": "2026-10-29T02:25:27Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 0
+    },
+    {
+      "n": 5,
+      "user": "dependabot[bot]",
+      "created_at": "2026-10-29T02:25:16Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 1
+    },
+    {
+      "n": 4,
+      "user": "dependabot[bot]",
+      "created_at": "2026-10-29T02:24:41Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 2
+    },
+    {
+      "n": 3,
+      "user": "dependabot[bot]",
+      "created_at": "2026-10-29T02:24:37Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 2
+    },
+    {
+      "n": 2,
+      "user": "dependabot[bot]",
+      "created_at": "2026-10-29T02:24:30Z",
+      "state": "closed",
+      "type": "pr",
+      "comments": 2
+    },
+    {
+      "n": 1,
+      "user": "SOCRAMbt",
+      "created_at": "2026-10-28T23:45:02Z",
+      "state": "closed",
+      "type": "issue",
+      "comments": 0
+    }
+  ],
+  "comments": [
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-11T21:07:51Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T18:34:26Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T18:34:28Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-18T18:34:30Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-11-18T18:34:30Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-18T18:34:35Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-11-18T18:34:36Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-03T12:46:24Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T01:30:17Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T01:31:49Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-06T04:57:14Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T11:43:18Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-06T11:43:43Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-10T12:44:44Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-11T17:58:25Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-17T12:44:58Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:06:29Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:06:32Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-28T19:06:32Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T19:06:34Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T20:25:15Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T20:25:18Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "dependabot[bot]",
+      "created_at": "2026-12-28T20:25:18Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "SOCRAMbt",
+      "created_at": "2026-12-28T20:25:22Z"
+    },
+    {
+      "kind": "/issues/comments",
+      "user": "ihprokinguni2042-crypto",
+      "created_at": "2026-12-28T21:36:06Z"
+    }
+  ],
+  "discussions": {
+    "totalCount": 1,
+    "nodes": [
+      {
+        "number": 38,
+        "author": {
+          "login": "SOCRAMbt"
+        },
+        "createdAt": "2026-12-28T19:07:08Z",
+        "comments": {
+          "totalCount": 0
+        }
+      }
+    ]
+  },
+  "releases": [
+    {
+      "tag": "v5.4.0",
+      "published_at": "2026-12-29T21:05:49Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.3.0",
+      "published_at": "2026-12-28T19:28:10Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.2.0",
+      "published_at": "2026-12-14T16:55:52Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.0.5",
+      "published_at": "2026-12-07T16:18:14Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.0.4",
+      "published_at": "2026-12-06T11:43:09Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.0.3",
+      "published_at": "2026-12-06T01:28:30Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.0.2",
+      "published_at": "2026-12-05T15:46:54Z",
+      "assets": []
+    },
+    {
+      "tag": "v5.0.1",
+      "published_at": "2026-12-05T15:09:18Z",
+      "assets": []
+    },
+    {
+      "tag": "v3.3.2",
+      "published_at": "2026-11-20T17:52:42Z",
+      "assets": []
+    },
+    {
+      "tag": "v3.3.1",
+      "published_at": "2026-11-18T23:28:45Z",
+      "assets": []
+    },
+    {
+      "tag": "v3.3.0",
+      "published_at": "2026-11-18T14:25:54Z",
+      "assets": []
+    },
+    {
+      "tag": "v3.2.6",
+      "published_at": "2026-11-18T14:26:04Z",
+      "assets": []
+    }
+  ],
+  "contributors": [
+    {
+      "login": "SOCRAMbt",
+      "contributions": 130
+    },
+    {
+      "login": "web-flow",
+      "contributions": 40
+    },
+    {
+      "login": "dependabot[bot]",
+      "contributions": 3
+    }
+  ],
+  "workflowRunsByDay": {
+    "2026-12-30": 12,
+    "2026-12-29": 10,
+    "2026-12-28": 61,
+    "2026-12-27": 3,
+    "2026-12-26": 3,
+    "2026-12-25": 3,
+    "2026-12-24": 8,
+    "2026-12-23": 3,
+    "2026-12-22": 3,
+    "2026-12-21": 21,
+    "2026-12-20": 4,
+    "2026-12-19": 4,
+    "2026-12-18": 4,
+    "2026-12-17": 8,
+    "2026-12-16": 2,
+    "2026-12-15": 2,
+    "2026-12-14": 5,
+    "2026-12-13": 1,
+    "2026-12-12": 7,
+    "2026-12-11": 11,
+    "2026-12-10": 7,
+    "2026-12-09": 2,
+    "2026-12-08": 2,
+    "2026-12-07": 26,
+    "2026-12-06": 29,
+    "2026-12-05": 4,
+    "2026-12-04": 2,
+    "2026-12-03": 7,
+    "2026-12-02": 1,
+    "2026-12-01": 1,
+    "2026-11-30": 2,
+    "2026-11-29": 2,
+    "2026-11-28": 2,
+    "2026-11-27": 2,
+    "2026-11-26": 9,
+    "2026-11-25": 2,
+    "2026-11-24": 23,
+    "2026-11-23": 3,
+    "2026-11-22": 3,
+    "2026-11-21": 35,
+    "2026-11-20": 13,
+    "2026-11-19": 7,
+    "2026-11-18": 85,
+    "2026-11-17": 2,
+    "2026-11-16": 2,
+    "2026-11-15": 11,
+    "2026-11-14": 38,
+    "2026-11-13": 17,
+    "2026-11-12": 7,
+    "2026-11-11": 20,
+    "2026-11-10": 3,
+    "2026-11-09": 2,
+    "2026-11-08": 3,
+    "2026-11-07": 3,
+    "2026-11-06": 3,
+    "2026-11-05": 7,
+    "2026-11-04": 3,
+    "2026-11-03": 4,
+    "2026-11-02": 2,
+    "2026-11-01": 3,
+    "2026-10-31": 26,
+    "2026-10-30": 3,
+    "2026-10-29": 19,
+    "2026-10-28": 12,
+    "2026-10-27": 1,
+    "2026-10-26": 15,
+    "2026-10-25": 3,
+    "2026-10-22": 17,
+    "2026-10-21": 2
+  },
+  "mergedDays": {
+    "2026-12-14": {
+      "views": 0,
+      "viewsUnique": 0,
+      "clones": 88,
+      "clonesUnique": 10
+    },
+    "2026-12-15": {
+      "views": 0,
+      "viewsUnique": 0,
+      "clones": 18,
+      "clonesUnique": 11
+    },
+    "2026-12-16": {
+      "views": 4,
+      "viewsUnique": 4,
+      "clones": 10,
+      "clonesUnique": 7
+    },
+    "2026-12-17": {
+      "views": 6,
+      "viewsUnique": 6,
+      "clones": 42,
+      "clonesUnique": 8
+    },
+    "2026-12-18": {
+      "views": 5,
+      "viewsUnique": 3,
+      "clones": 12,
+      "clonesUnique": 7
+    },
+    "2026-12-19": {
+      "views": 3,
+      "viewsUnique": 3,
+      "clones": 18,
+      "clonesUnique": 10
+    },
+    "2026-12-20": {
+      "views": 1,
+      "viewsUnique": 1,
+      "clones": 26,
+      "clonesUnique": 8
+    },
+    "2026-12-21": {
+      "views": 3,
+      "viewsUnique": 3,
+      "clones": 174,
+      "clonesUnique": 7
+    },
+    "2026-12-22": {
+      "views": 4,
+      "viewsUnique": 4,
+      "clones": 7,
+      "clonesUnique": 3
+    },
+    "2026-12-23": {
+      "views": 7,
+      "viewsUnique": 6,
+      "clones": 14,
+      "clonesUnique": 10
+    },
+    "2026-12-24": {
+      "views": 6,
+      "viewsUnique": 5,
+      "clones": 36,
+      "clonesUnique": 3
+    },
+    "2026-12-25": {
+      "views": 2,
+      "viewsUnique": 2,
+      "clones": 4,
+      "clonesUnique": 2
+    },
+    "2026-12-26": {
+      "views": 3,
+      "viewsUnique": 3,
+      "clones": 10,
+      "clonesUnique": 6
+    },
+    "2026-12-27": {
+      "views": 4,
+      "viewsUnique": 4,
+      "clones": 8,
+      "clonesUnique": 5
+    },
+    "2026-12-28": {
+      "views": 31,
+      "viewsUnique": 27,
+      "clones": 705,
+      "clonesUnique": 55
+    }
+  }
+}

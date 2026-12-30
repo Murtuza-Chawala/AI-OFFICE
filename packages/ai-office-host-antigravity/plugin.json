@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "ai-office",
   "displayName": "AI Office",
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "Run AI-OFFICE work cards end to end in Antigravity through native skills, rules, subagents and lifecycle hooks. The model is chosen by Antigravity.",
   "suggestedPrompts": [
     "Work the current AI-OFFICE card through gates and evidence",

@@ -1,5 +1,10 @@
 # ai-office-host-antigravity
 
+## 5.6.1 - 2026-12-30
+
+### Changed
+- Version alignment only.
+
 ## 5.6.0 - 2026-12-30
 
 ### Added

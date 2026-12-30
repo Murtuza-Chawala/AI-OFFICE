@@ -256,7 +256,7 @@ El catálogo de agentes que se cuenta abajo no viene incluido. Se lee de un chec
 <!-- BEGIN GENERATED: facts -->
 | | |
 |---|---|
-| **Paquete** | `ai-office` v5.6.0 |
+| **Paquete** | `ai-office` v5.6.1 |
 | **Tools** | 18 |
 | **Hooks** | 7 |
 | **API de plugin** | `@opencode/plugin@2.3.2` |

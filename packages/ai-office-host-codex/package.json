@@ -1,6 +1,6 @@
 {
   "name": "ai-office-host-codex",
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "Codex plugin and adapter for AI-OFFICE (beta, not verified against a real Codex CLI)",
   "type": "module",
   "main": "./dist/CodexAdapter.js",
@@ -34,7 +34,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "ai-office-core": "5.6.0"
+    "ai-office-core": "5.6.1"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",

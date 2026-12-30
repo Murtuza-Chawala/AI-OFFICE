@@ -26379,10 +26379,10 @@ function pickAssist2(office, state, _registry, member) {
 // src/office/receipt.ts
 import { randomBytes as randomBytes3 } from "node:crypto";
 import { mkdir, readFile, readdir, rm as rm2, stat, unlink, writeFile } from "node:fs/promises";
-import { tmpdir } from "node:os";
+import { homedir } from "node:os";
 import path18 from "node:path";
 var TTL_MS = 60 * 6e4;
-var dir = () => path18.join(process.env.CLAUDE_PLUGIN_DATA || path18.join(tmpdir(), "ai-office-cc"), "receipts");
+var dir = () => path18.join(homedir(), ".claude", "ai-office", "receipts");
 async function issueReceipt(input2) {
   const folder = dir();
   await mkdir(folder, { recursive: true });
@@ -26411,7 +26411,7 @@ var callArgs = external_exports.object({
 // hooks/office.mjs
 import { spawnSync } from "node:child_process";
 import { existsSync as existsSync3, mkdirSync, readFileSync as readFileSync2, rmdirSync, statSync as statSync2, writeFileSync } from "node:fs";
-import { tmpdir as tmpdir2 } from "node:os";
+import { tmpdir } from "node:os";
 import path19 from "node:path";
 var RUN_COMMAND = /^\s*\/ai-office:run(\s|$)/;
 var SPAWN_TOOLS = /* @__PURE__ */ new Set(["Agent", "Task"]);
@@ -26453,7 +26453,7 @@ function versionWarning(text) {
   return ` WARNING: Claude Code ${version2 ? version2.join(".") : "(unknown version)"} may ignore onFailure; update to ${MIN_CLAUDE.join(".")} or a failing hook will not block.`;
 }
 var claudeVersion = () => process.env.AI_OFFICE_CLAUDE_VERSION ?? spawnSync("claude --version", { shell: true, encoding: "utf8", timeout: 1e4 }).stdout;
-var stateDir = () => process.env.CLAUDE_PLUGIN_DATA || path19.join(tmpdir2(), "ai-office-cc");
+var stateDir = () => process.env.CLAUDE_PLUGIN_DATA || path19.join(tmpdir(), "ai-office-cc");
 var stateFile = (id) => path19.join(stateDir(), `${String(id).replace(/[^\w-]/g, "_")}.json`);
 var load = (id) => {
   try {

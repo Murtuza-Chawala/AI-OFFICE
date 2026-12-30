@@ -1,7 +1,7 @@
 {
   "name": "ai-office",
   "private": true,
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "Universal multi-agent framework for AI coding platforms (OpenCode, Codex, Claude Code, Antigravity)",
   "license": "MIT",
   "type": "module",

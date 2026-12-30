@@ -44914,7 +44914,7 @@ ${tickets.map(launchLine).join("\n")}`;
 
 // src/mcp/server.ts
 var script = path21.join(path21.dirname(fileURLToPath2(import.meta.url)), "..", "hooks", "desk.mjs");
-var server = new Server({ name: "ai-office", version: "5.6.0" }, { capabilities: { tools: {} } });
+var server = new Server({ name: "ai-office", version: "5.6.1" }, { capabilities: { tools: {} } });
 server.setRequestHandler(ListToolsRequestSchema, async () => ({ tools: listTools(process.cwd()) }));
 server.setRequestHandler(CallToolRequestSchema, async (request) => {
   try {

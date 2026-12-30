@@ -1,6 +1,6 @@
 {
   "name": "ai-office-host-claudecode",
-  "version": "5.6.0",
+  "version": "5.6.1",
   "description": "AI-OFFICE plugin for Claude Code: task cards, agents, message bus, independent review, subagent limits and a test gate",
   "type": "module",
   "main": "./dist/ClaudeCodeAdapter.js",
@@ -30,7 +30,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "ai-office-core": "5.6.0"
+    "ai-office-core": "5.6.1"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",

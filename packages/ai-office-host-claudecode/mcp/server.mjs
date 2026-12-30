@@ -44711,10 +44711,10 @@ async function ensureBound(office, ccAgentId, member) {
 
 // src/office/receipt.ts
 import { mkdir, readFile, readdir, rm, stat, unlink, writeFile } from "node:fs/promises";
-import { tmpdir } from "node:os";
+import { homedir } from "node:os";
 import path21 from "node:path";
 var TTL_MS = 60 * 6e4;
-var dir = () => path21.join(process.env.CLAUDE_PLUGIN_DATA || path21.join(tmpdir(), "ai-office-cc"), "receipts");
+var dir = () => path21.join(homedir(), ".claude", "ai-office", "receipts");
 async function consumeReceipt(tool2, caller) {
   if (!/^[0-9a-f]{32}$/.test(caller.receipt ?? "")) return false;
   const file2 = path21.join(dir(), caller.receipt);
@@ -44969,7 +44969,7 @@ Independent reviewers: ${reviewers.join(", ") || "none"}` + await launchList(off
 
 // src/mcp/server.ts
 var projectDir = process.env.CLAUDE_PROJECT_DIR || process.cwd();
-var server = new Server({ name: "ai-office", version: "5.6.0" }, { capabilities: { tools: {} } });
+var server = new Server({ name: "ai-office", version: "5.6.1" }, { capabilities: { tools: {} } });
 server.setRequestHandler(ListToolsRequestSchema, async () => ({ tools: listTools(projectDir) }));
 server.setRequestHandler(CallToolRequestSchema, async (request) => {
   try {

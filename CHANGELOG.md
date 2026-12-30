@@ -1,4 +1,9 @@
 
+## 5.6.1 - 2026-12-30
+
+### Fixed
+- Claude Code: every office tool failed with "hooks are not running" on a real host. The hook and the MCP server now use the same receipt folder.
+
 ## 5.6.0 - 2026-12-30
 
 ### Added

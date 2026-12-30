@@ -256,7 +256,7 @@ The agent catalog counted below is not bundled. It is read from a separate `agen
 <!-- BEGIN GENERATED: facts -->
 | | |
 |---|---|
-| **Package** | `ai-office` v5.6.0 |
+| **Package** | `ai-office` v5.6.1 |
 | **Tools** | 18 |
 | **Hooks** | 7 |
 | **Plugin API** | `@opencode/plugin@2.3.2` |

@@ -5,7 +5,7 @@
  */
 import { randomBytes } from 'node:crypto';
 import { mkdir, readFile, readdir, rm, stat, unlink, writeFile } from 'node:fs/promises';
-import { tmpdir } from 'node:os';
+import { homedir } from 'node:os';
 import path from 'node:path';
 
 /** Longer than any permission prompt is left open. */
@@ -25,7 +25,11 @@ interface Receipt {
   agent: string | null;
 }
 
-const dir = (): string => path.join(process.env.CLAUDE_PLUGIN_DATA || path.join(tmpdir(), 'ai-office-cc'), 'receipts');
+/**
+ * Both processes must compute the same folder. CLAUDE_PLUGIN_DATA is not used:
+ * Claude Code can give the hook and the MCP server different values.
+ */
+const dir = (): string => path.join(homedir(), '.claude', 'ai-office', 'receipts');
 
 export async function issueReceipt(input: Receipt): Promise<string> {
   const folder = dir();
