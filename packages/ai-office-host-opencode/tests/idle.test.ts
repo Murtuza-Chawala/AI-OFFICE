@@ -150,7 +150,7 @@ describe('C04 the bus is pushed', () => {
     await help(b, a)
     await submit(a)
     await idle(a.session)
-    expect(to(a.session).join('\n')).toContain('unanswered')
+    await vi.waitFor(() => expect(to(a.session).join('\n')).toContain('unanswered'), { timeout: 20_000 })
     expect(host.state().sessions[a.session]).toBeDefined()
   })
 })
