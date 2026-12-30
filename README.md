@@ -27,6 +27,8 @@ Open a new session and type `/ai-office:run fix the failing test`.
 
 <p align="center"><a href="https://github.com/SOCRAMbt/AI-OFFICE"><img src="docs/assets/star.svg" width="900" alt="Star AI-OFFICE on GitHub"></a><br><sub>One click on **Star** (top right) helps other people find it.</sub></p>
 
+<p align="center">🤥 Has an agent ever lied to you? [Hang it on the Wall of Lies](https://github.com/SOCRAMbt/AI-OFFICE/issues/63).</p>
+
 > **Status:** the Claude Code office was run end to end with real models (2.1.358): two agents, two cards, independent review, gate. In OpenCode (2.6.7) the plugin loads and spawns a subagent; a full card close with a real model is not verified yet. Codex and Antigravity have the same office, tested only against a simulated host.
 
 <div align="center">
