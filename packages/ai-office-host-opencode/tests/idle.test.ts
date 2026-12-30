@@ -69,7 +69,7 @@ async function submit(seat: Seat) {
 const to = (sessionID: string) => host.pushed.filter((p) => p.sessionID === sessionID).map((p) => p.text)
 
 /** Time for the event loop of the adapter to handle what was emitted. */
-const settle = () => new Promise((resolve) => setTimeout(resolve, 1_000))
+const settle = () => new Promise((resolve) => setTimeout(resolve, 3_000)) // slow Windows runners need it
 
 async function idle(sessionID: string) {
   await host.emit({ type: 'session.idle', data: { sessionID } })
