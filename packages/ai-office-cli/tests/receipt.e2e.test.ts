@@ -59,7 +59,7 @@ async function failReceiptRename() {
   // A deterministic file-specific rename failure on an otherwise writable filesystem.
   const inject = path.join(dir, 'fail-rename.cjs')
   await fs.writeFile(inject, `const fs = require('node:fs'); const rename = fs.renameSync; fs.renameSync = (from, to) => { if (String(to).endsWith('gate-receipt.json')) throw Object.assign(new Error('synthetic rename failure'), {code: 'EBUSY'}); return rename(from, to) }; require('node:module').syncBuiltinESMExports();`)
-  env.NODE_OPTIONS = `${env.NODE_OPTIONS ?? ''} --require "${inject}"`.trim()
+  env.NODE_OPTIONS = `${env.NODE_OPTIONS ?? ''} --require "${inject.replaceAll('\\', '/')}"`.trim()
 }
 
 async function actualGate(exitCode: number) {
