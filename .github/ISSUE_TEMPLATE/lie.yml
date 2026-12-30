@@ -1,0 +1,29 @@
+name: "🤥 Report a lie"
+description: Your agent swore it did something. It had not. Two minutes, no code.
+title: "Lie: "
+labels: [lie]
+body:
+  - type: input
+    id: claim
+    attributes:
+      label: What the agent said
+      placeholder: '"Done, all tests pass."'
+    validations:
+      required: true
+  - type: textarea
+    id: truth
+    attributes:
+      label: What had really happened
+      description: Spanish or English, both are fine. Remove secrets and private paths before posting.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent or tool
+      placeholder: Claude Code, OpenCode, Codex, something else
+  - type: textarea
+    id: catch
+    attributes:
+      label: How could a machine have caught it? (optional)
+      description: A command, a file check, anything. A guess is welcome.

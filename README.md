@@ -4,6 +4,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/SOCRAMbt/AI-OFFICE/ci.yml?style=for-the-badge&label=CI)](https://github.com/SOCRAMbt/AI-OFFICE/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/ai-office-cli?style=for-the-badge&color=cb3837)](https://www.npmjs.com/package/ai-office-cli)
+[![Stars](https://img.shields.io/github/stars/SOCRAMbt/AI-OFFICE?style=for-the-badge&color=ffd23f)](https://github.com/SOCRAMbt/AI-OFFICE/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D22-339933?style=for-the-badge)](https://nodejs.org)
 
@@ -23,6 +24,10 @@ claude plugin install ai-office@ai-office
 Open a new session and type `/ai-office:run fix the failing test`.
 
 <p align="center"><img src="docs/assets/demo.gif" width="900" alt="A real session: the gate fails, Claude fixes the bug, the gate passes"><br><sub>A real Claude Code session, replayed and abridged.</sub></p>
+
+<p align="center"><a href="https://github.com/SOCRAMbt/AI-OFFICE"><img src="docs/assets/star.svg" width="900" alt="Star AI-OFFICE on GitHub"></a><br><sub>One click on **Star** (top right) helps other people find it.</sub></p>
+
+<p align="center">🤥 Has an agent ever lied to you? [Hang it on the Wall of Lies](https://github.com/SOCRAMbt/AI-OFFICE/issues/63).</p>
 
 > **Status:** the Claude Code office was run end to end with real models (2.1.358): two agents, two cards, independent review, gate. In OpenCode (2.6.7) the plugin loads and spawns a subagent; a full card close with a real model is not verified yet. Codex and Antigravity have the same office, tested only against a simulated host.
 
