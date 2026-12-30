@@ -4,7 +4,7 @@
 
 **Agents here must prove their work. Contributors get a warmer welcome.**
 
-[Good first issues](https://github.com/SOCRAMbt/AI-OFFICE/labels/good%20first%20issue) · [Discussions](https://github.com/SOCRAMbt/AI-OFFICE/discussions) · [Español: escribí en tu idioma](#language)
+**[Start here](https://github.com/SOCRAMbt/AI-OFFICE/issues/62)** · [Good first issues](https://github.com/SOCRAMbt/AI-OFFICE/labels/good%20first%20issue) · [Discussions](https://github.com/SOCRAMbt/AI-OFFICE/discussions) · [Español: escribí en tu idioma](#language)
 
 </div>
 
@@ -69,3 +69,12 @@ English or Spanish, both are fine. / Podés escribir en español.
 ## Security and conduct
 
 Vulnerabilities go through [private reporting](https://github.com/SOCRAMbt/AI-OFFICE/security/advisories/new), never a public issue. Everyone follows the [Code of Conduct](CODE_OF_CONDUCT.md). AI-OFFICE collects no telemetry.
+
+## Thank you
+
+People who already made the office better:
+
+- [ame-ml-ai](https://github.com/ame-ml-ai) fixed the release check on Windows (#51)
+- [Fr0styBox](https://github.com/Fr0styBox) cleaned up stale knip entries (#52)
+
+Merge something and add your line in the same PR.

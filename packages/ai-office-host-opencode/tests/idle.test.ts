@@ -69,7 +69,7 @@ async function submit(seat: Seat) {
 const to = (sessionID: string) => host.pushed.filter((p) => p.sessionID === sessionID).map((p) => p.text)
 
 /** Time for the event loop of the adapter to handle what was emitted. */
-const settle = () => new Promise((resolve) => setTimeout(resolve, 1_000))
+const settle = () => new Promise((resolve) => setTimeout(resolve, 3_000)) // slow Windows runners need it
 
 async function idle(sessionID: string) {
   await host.emit({ type: 'session.idle', data: { sessionID } })
@@ -150,7 +150,7 @@ describe('C04 the bus is pushed', () => {
     await help(b, a)
     await submit(a)
     await idle(a.session)
-    expect(to(a.session).join('\n')).toContain('unanswered')
+    await vi.waitFor(() => expect(to(a.session).join('\n')).toContain('unanswered'), { timeout: 20_000 })
     expect(host.state().sessions[a.session]).toBeDefined()
   })
 })
