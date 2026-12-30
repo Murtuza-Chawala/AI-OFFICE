@@ -2,7 +2,8 @@
 // AI-OFFICE hooks for Claude Code: strict subagent limits and a test gate.
 // Dependency-free. Active only after the user runs /ai-office:run.
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, rmdirSync, statSync, writeFileSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, renameSync, rmdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
@@ -115,8 +116,33 @@ function runGate(state) {
   return { passed: res.status === 0, command, output, status: res.status };
 }
 
+const evidenceDir = (id, state) => path.join(state.cwd, '.oficina', 'artifacts', `cc-${String(id).replace(/[^\w-]/g, '_')}`);
+
+// The receipt records only structured gate metadata, never the command or its output.
+// Starting a new run replaces the previous receipt with pending evidence before any gate runs.
+function writeGateReceipt(id, state, gate) {
+  if (!state.receiptRunId) return; // A run started by an older hook has no trustworthy start marker.
+  const dir = evidenceDir(id, state);
+  mkdirSync(dir, { recursive: true });
+  const file = path.join(dir, 'gate-receipt.json');
+  const tmp = path.join(dir, `.gate-receipt-${randomUUID()}.tmp`);
+  const receipt = {
+    version: 1,
+    runId: state.receiptRunId,
+    startedAt: state.receiptStartedAt,
+    outcome: !gate ? 'pending' : gate.passed ? 'passed' : 'not_verified',
+    exitCode: gate?.status ?? null,
+  };
+  try {
+    writeFileSync(tmp, JSON.stringify(receipt), { flag: 'wx', mode: 0o600 });
+    renameSync(tmp, file);
+  } finally {
+    rmSync(tmp, { force: true });
+  }
+}
+
 function writeEvidence(id, state, gate) {
-  const dir = path.join(state.cwd, '.oficina', 'artifacts', `cc-${String(id).replace(/[^\w-]/g, '_')}`);
+  const dir = evidenceDir(id, state);
   mkdirSync(dir, { recursive: true });
   const file = path.join(dir, 'gate.log');
   writeFileSync(
@@ -134,7 +160,11 @@ export function handle(input) {
     const flags = parseFlags(input.prompt);
     if (flags.error) return { exitCode: 2, stderr: `AI-OFFICE: ${flags.error}` };
     const cwd = input.cwd ?? process.cwd();
-    withLock(id, () => save(id, { ...flags, cwd, active: true, running: [], pending: [], total: 0, failures: 0, stopped: [] }));
+    withLock(id, () => {
+      const state = { ...flags, cwd, active: true, running: [], pending: [], total: 0, failures: 0, stopped: [], receiptRunId: randomUUID(), receiptStartedAt: Date.now() };
+      writeGateReceipt(id, state);
+      save(id, state);
+    });
     const limits = `max ${flags.maxAgents} parallel subagents${flags.maxTotal === null ? '' : `, ${flags.maxTotal} in total`}`;
     return { stdout: `AI-OFFICE run active: ${limits}. Gate: ${flags.gate || testCommand(cwd) || 'none found'}. These limits are enforced by hooks.${versionWarning(claudeVersion())}` };
   }
@@ -146,14 +176,23 @@ export function handle(input) {
     if (input.background_tasks?.some((task) => task.type === 'subagent')) return {};
     const state = load(id);
     const gate = runGate(state);
-    const file = writeEvidence(id, state, gate);
+    const result = withLock(id, () => {
+      const current = load(id);
+      // A new /run can start while this gate is running. Never let stale completion
+      // replace its pending evidence or active state, or publish a duplicate completion.
+      if (!current?.active || current.receiptRunId !== state.receiptRunId) return null;
+      const file = writeEvidence(id, current, gate);
+      writeGateReceipt(id, current, gate);
+      const failures = gate.passed ? current.failures : current.failures + 1;
+      const giveUp = failures >= MAX_GATE_FAILURES;
+      save(id, { ...current, failures, active: !gate.passed && !giveUp });
+      return { file, failures, giveUp };
+    });
+    if (!result) return {};
+    const { file, failures, giveUp } = result;
     if (gate.passed) {
-      withLock(id, () => save(id, { ...state, active: false }));
       return { stdout: JSON.stringify({ systemMessage: `AI-OFFICE gate PASS (${gate.command}). Evidence: ${file}` }) };
     }
-    const failures = state.failures + 1;
-    const giveUp = failures >= MAX_GATE_FAILURES;
-    withLock(id, () => save(id, { ...load(id), failures, active: !giveUp }));
     if (giveUp) {
       return { stdout: JSON.stringify({ systemMessage: `AI-OFFICE: NOT VERIFIED. Gate failed ${failures} times. Evidence: ${file}` }) };
     }
